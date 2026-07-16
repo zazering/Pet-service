@@ -1,15 +1,105 @@
-.env
-.env/
-.venv/
+# =========================
+# Python / Django (backend)
+# =========================
 
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables (secrets!)
+.env
+*.env
+
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# Django specific
 db.sqlite3
+db.sqlite3-journal
+staticfiles/
+mediafiles/
+media/
+*.log
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# =========================
+# Node.js / Angular (frontend)
+# =========================
 
 node_modules/
-dist/
-.angular/
+npm-debug.log*
+yarn-error.log
+yarn-debug.log*
+.pnp.*
 
-*.log
+# Angular build artifacts
+frontend/dist/
+frontend/out-tsc/
+frontend/bazel-out/
+frontend/.angular/cache
+
+# =========================
+# IDEs & Editors
+# =========================
+
+# PyCharm / IntelliJ IDEA
+.idea/
+
+# VS Code
 .vscode/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Emacs swap
+*.swp
+*.swo
+*~
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Docker
+# =========================
+
+# Не игнорировать docker-compose.yml и Dockerfile — они нужны в репозитории
+
+# =========================
+# Misc
+# =========================
+
+# Тестовые файлы
+test.txt
+
+# Pyright
+pyrightconfig.json

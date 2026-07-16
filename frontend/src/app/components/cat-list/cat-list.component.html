@@ -1,0 +1,18 @@
+<div class="dashboard-container">
+  <h2>Мои питомцы</h2>
+
+  <button class="add-btn">Добавить нового кота</button>
+
+  <div class="cats-grid">
+    @for (cat of cats; track cat.id) {
+      <div class="cat-card">
+        <h3>{{ cat.name }} <small>({{ cat.breed }})</small></h3>
+        <p><strong>Возраст:</strong> {{ cat.age }} мес.</p>
+        <p><strong>Пушистость:</strong> {{ cat.hairiness }}</p>
+        <p><em>{{ cat.description }}</em></p>
+      </div>
+    } @empty {
+      <p>У вас пока нет добавленных питомцев.</p>
+    }
+  </div>
+</div>
